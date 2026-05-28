@@ -24,3 +24,4 @@
     - [x] model feet
     - [x] model magnets
 - [ ] add magnetic attachment for strapping; strap to legs
+- [ ] remove additional face mount holes
